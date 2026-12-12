@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "CohortHonestDiD"]
+	path = CohortHonestDiD
+	url = https://github.com/lzy318/cohorthonestdid
